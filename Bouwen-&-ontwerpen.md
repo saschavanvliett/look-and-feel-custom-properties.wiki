@@ -29,3 +29,14 @@ Dit zijn een aantal comments die ik heb gebruikt:
 /* Grootte en plek van de boxen */
 <!-- Alle main stukken met vlakken erin -->
 ```
+
+Hier zie je alle boxen op de juiste volgorde:
+
+```
+  <div id='box'>
+    </div>
+    <div id='box2'>
+    </div>
+    <div id='box3'>
+    </div>
+```
