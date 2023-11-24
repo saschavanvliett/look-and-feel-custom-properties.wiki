@@ -1,5 +1,6 @@
-```CSS
+In de bouw/ontwerpfase 
 
+```CSS
 :root {
     --primary-color-orange: #F7A100;
     --secundary-color-lightblack:#333333; 
