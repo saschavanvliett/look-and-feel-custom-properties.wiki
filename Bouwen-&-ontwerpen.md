@@ -1,4 +1,4 @@
-In de bouw/ontwerpfase 
+In de bouw/ontwerpfase ben ik begonnen met het identificeren van welke elementen vaker terugkomen in de living styleguide. Hieronder zie je hoe ik kleuren en  heb omgetoverd in custom properties. Daarnaast heb ik ook de teksten en de border-radius een grootte gegeven. Door dit in de root in te voeren, kan je ervoor zorgen dat je makkelijk voor alle teksten weet hoe groot ze moeten zijn en welke kleuren ze moeten hebben vanuit de huisstijl.
 
 
 ```CSS
